@@ -1,5 +1,5 @@
 
-    
+
 import { useState } from "react";
 
 export default function Calculator() {
@@ -55,9 +55,10 @@ export default function Calculator() {
             }}>
 
                 {["7", "8", "9", "/",
-                  "4", "5", "6", "*",
-                  "1", "2", "3", "-",
-                  "0", "C", "=", "+"].map((value) => (
+                "4", "5", "6", "*",
+                "1", "2", "3", "-",
+                "0", "E", "C", "=",
+                "+"].map((value) => (
 
                     <button
                         key={value}
